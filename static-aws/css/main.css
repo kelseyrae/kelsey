@@ -498,12 +498,12 @@ header nav ul li a.bordered {
   letter-spacing: -0.05em;
   margin-top: 0.5em;
   margin-bottom: .4em;
+  text-wrap: balance;
 }
 @media screen and (max-width: 540px) {
   #content section.intro h1 {
-    font-size: 4em;
-    line-height: 1.2em;
-    padding-top: 0.4em;
+    font-size: 1.875em;
+    line-height: 1.2;
   }
 }
 #content section.intro h1 span.nl {
@@ -516,7 +516,7 @@ header nav ul li a.bordered {
 }
 #content section.intro p {
   font-size: 1.25em;
-  line-height: 1.1em;
+  line-height: 1.35;
   letter-spacing: 0.02em;
 }
 #content section.row {
